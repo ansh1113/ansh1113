@@ -23,7 +23,7 @@ while True:
 own = [r for r in repos if not r["fork"]]
 stars = sum(r["stargazers_count"] for r in own)
 forks = sum(r["forks_count"] for r in own)
-line = f"**{stars}** stars · **{forks}** forks · **{user['followers']}** followers · **{len(own)}** public repos"
+line = f"**{stars}** stars · **{forks}** forks · **{user['followers']}** followers · **{len(own)}** original public repos"
 
 text = open("README.md").read()
 text = re.sub(
