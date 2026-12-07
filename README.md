@@ -2,7 +2,7 @@
 
 Robotics engineer building learning-enabled systems that perceive, plan, and act safely in the physical world.
 
-M.Eng. in Autonomy & Robotics, University of Illinois Urbana-Champaign. Experience in bimanual manipulation, robot learning, autonomous navigation, and precision robotic control.
+Master's in Autonomy & Robotics, University of Illinois Urbana-Champaign. Experience in bimanual manipulation, robot learning, autonomous navigation, and precision robotic control.
 
 [Portfolio](https://anshbhansali.com) · [Resume](https://anshbhansali.com/Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/anshbhansali/) · [Email](mailto:anshbhansali5@gmail.com)
 
