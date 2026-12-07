@@ -5,7 +5,7 @@ Robotics engineer building learning-enabled systems that perceive, plan, and act
 [Portfolio](https://anshbhansali.com) · [Resume](https://anshbhansali.com/Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/anshbhansali/) · [Email](mailto:anshbhansali5@gmail.com)
 
 <!--STATS:START-->
-**62** stars · **7** forks · **9** followers · **31** public repos
+**62** stars · **7** forks · **9** followers · **32** public repos
 <!--STATS:END-->
 
 ## Featured work
