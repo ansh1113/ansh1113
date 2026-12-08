@@ -7,7 +7,7 @@ Master's in Autonomy & Robotics, University of Illinois Urbana-Champaign. Experi
 [Portfolio](https://anshbhansali.com) · [Resume](https://anshbhansali.com/Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/anshbhansali/) · [Email](mailto:anshbhansali5@gmail.com)
 
 <!--STATS:START-->
-**62** stars · **7** forks · **9** followers · **32** original public repos
+**63** stars · **7** forks · **9** followers · **32** original public repos
 <!--STATS:END-->
 
 ## Featured work
